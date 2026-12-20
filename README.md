@@ -140,6 +140,7 @@ Simulated buyers give a fast first read, not a final answer. Use them to pick wh
 | [LinkedIn Sales Navigator](https://business.linkedin.com/sales-solutions) | Search and filter LinkedIn for buyers | Core $119.99 a month | Finding decision makers on LinkedIn |
 | [Clay](https://www.clay.com/) | Builds and enriches account lists | Free (100 data credits a month); Launch from $167 a month billed yearly | Scoring accounts against your ICP |
 | [FundedThisWeek](https://fundedthisweek.com/) | Daily SEC Form D feed of newly funded startups with domains and open roles | Free JSON/CSV previews and email-unlocked CSV; $19 archive or $49/mo Pro | B2B founders targeting newly funded startups |
+| [Lead Scorer MCP](https://lead-scorer.com/mcp-server) | Scores accounts in your CRM against product-specific fit criteria through an AI assistant | [Free CRM and MCP access; Pro €99/month](https://lead-scorer.com/#pricing) | Applying the same qualification rubric to founder-led sales lists |
 
 [Full list with sources](https://www.rightsuite.co/blog/best-icp-tools-for-founders-2026?utm_source=github&utm_medium=awesome-list)
 
